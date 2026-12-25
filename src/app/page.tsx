@@ -4,6 +4,7 @@ import Link from "next/link";
 import { BusinessFacts } from "@/components/BusinessFacts";
 import { CallToAction } from "@/components/CallToAction";
 import { ProductCard } from "@/components/ProductCard";
+import { RailingAnimation } from "@/components/RailingAnimation";
 import { Reasons } from "@/components/Reasons";
 import { business } from "@/config/business";
 import {
@@ -20,20 +21,14 @@ export const metadata = pageMetadata(
   `Stockist of stainless steel railing fittings, master pillars, glass spigots, balusters and pipes in ${business.locality}, ${business.city}. SS 202 and SS 304. Call ${business.phone}.`,
 );
 
-const heroPhotos = [
-  { src: "/shop/pillars-wood.webp", alt: "Stainless steel and carved wood master pillars" },
-  { src: "/shop/pillars-gold.webp", alt: "Gold PVD coated railing pillars" },
-  { src: "/shop/pillars-etched.webp", alt: "Laser etched square master pillars" },
-];
-
 const linkClass =
   "inline-flex items-center gap-2 py-2 font-semibold text-teal hover:text-teal-dark";
 
 export default function HomePage() {
   return (
     <>
-      <section className="bg-ink text-white">
-        <div className="shell grid gap-10 py-10 lg:grid-cols-[1.05fr_1fr] lg:items-center lg:gap-14 lg:py-14">
+      <section className="relative bg-ink text-white">
+        <div className="shell grid gap-10 py-10 lg:min-h-[38rem] lg:grid-cols-[1.05fr_1fr] lg:items-center lg:gap-14 lg:py-14">
           <div>
             <p className="font-semibold text-gold">
               {business.name}, {business.locality}, {business.city}
@@ -61,24 +56,9 @@ export default function HomePage() {
               </Link>
             </div>
           </div>
-          <div className="grid grid-cols-3 gap-2 sm:gap-3">
-            {heroPhotos.map(({ src, alt }) => (
-              <div
-                key={src}
-                className="relative aspect-[16/25] overflow-hidden rounded bg-slate"
-              >
-                <Image
-                  src={src}
-                  alt={alt}
-                  fill
-                  loading="eager"
-                  fetchPriority="high"
-                  sizes="(min-width: 1024px) 200px, 33vw"
-                  className="object-cover"
-                />
-              </div>
-            ))}
-          </div>
+        </div>
+        <div className="relative aspect-[4/3] overflow-hidden lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:w-[46%]">
+          <RailingAnimation className="absolute inset-0 size-full" />
         </div>
       </section>
 
