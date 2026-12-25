@@ -1,5 +1,9 @@
 import { business } from "@/config/business";
 
+const phones = [business.phone, business.secondPhone].filter(
+  (p): p is string => Boolean(p),
+);
+
 export function BusinessFacts() {
   const facts = [
     ["Business type", "Trader, wholesaler and distributor"],
@@ -21,6 +25,21 @@ export function BusinessFacts() {
           <dd className="font-medium">{value}</dd>
         </div>
       ))}
+      {phones.length > 0 && (
+        <div className="grid grid-cols-[8.5rem_1fr] gap-x-4 gap-y-1.5 border-b border-line py-3.5">
+          <dt className="text-slate">Phone</dt>
+          {phones.map((phone) => (
+            <dd key={phone} className="col-start-2 font-medium">
+              <a
+                href={`tel:${phone.replace(/[^\d+]/g, "")}`}
+                className="hover:text-teal hover:underline"
+              >
+                {phone}
+              </a>
+            </dd>
+          ))}
+        </div>
+      )}
     </dl>
   );
 }

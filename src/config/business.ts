@@ -13,6 +13,8 @@ export type Business = {
   whatsapp: string | null;
   /** As it should be read by people, e.g. "+91 00000 00000". */
   phone: string | null;
+  /** Second number, shown with the first in "Business details". */
+  secondPhone: string | null;
   email: string | null;
   /** Full shop address, one line. */
   address: string | null;
@@ -47,6 +49,7 @@ export const business: Business = {
   // The number on the shop signboard.
   whatsapp: "919971712922",
   phone: "+91 99717 12922",
+  secondPhone: "+91 80947 70669",
   email: "mahadeventerprises1210@gmail.com",
   address: "63-C, Raghushree Market (Basement), Ajmeri Gate, Delhi 110006",
   postalCode: "110006",
