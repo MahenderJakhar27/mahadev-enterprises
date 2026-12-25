@@ -9,7 +9,6 @@ export function BusinessFacts() {
     ["Business type", "Trader, wholesaler and distributor"],
     ["Stockist of", "SS pipes, pipe fittings and railing fittings"],
     ["Steel grades", "SS 202 and SS 304"],
-    ["Authorised dealer", business.authorisedDealer],
     ["Shop", business.address],
     ["Open", business.hours?.label],
     ["GSTIN", business.gstin],

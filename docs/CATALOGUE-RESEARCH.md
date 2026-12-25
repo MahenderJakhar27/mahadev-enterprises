@@ -10,7 +10,7 @@ owner's own browser. Both profiles and the shop signboard show the same GSTIN.
 
 | Detail | Source |
 | --- | --- |
-| Phone, address, steel grades, ARCHi dealership | Shop signboard photo |
+| Phone, address, steel grades | Shop signboard photo |
 | GSTIN | Signboard, IndiaMART and Justdial |
 | Email and opening hours | Justdial |
 | Business type | IndiaMART |

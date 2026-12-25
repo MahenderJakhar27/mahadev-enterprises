@@ -1,4 +1,3 @@
-import { business } from "@/config/business";
 import { categories, products } from "@/data/products";
 
 const reasons = [
@@ -9,10 +8,6 @@ const reasons = [
   {
     title: "SS 202 and SS 304",
     text: "We stock railing and pipe fittings in both grades. Tell us where the railing will stand and ask which grade suits it.",
-  },
-  {
-    title: `Authorised dealer for ${business.authorisedDealer}`,
-    text: "Ask us about ARCHi glass spigots and railing fittings.",
   },
   {
     title: "Finishes to match",

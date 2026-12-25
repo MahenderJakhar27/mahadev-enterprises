@@ -28,7 +28,6 @@ export type Business = {
     days: string[];
   } | null;
   gstin: string | null;
-  authorisedDealer: string | null;
   links: { indiamart: string; justdial: string };
 };
 
@@ -62,7 +61,6 @@ export const business: Business = {
     days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
   },
   gstin: "07BFDPJ5834G1ZI",
-  authorisedDealer: "ARCHi steel india",
 
   links: {
     indiamart: "https://www.indiamart.com/mahadeventerprises-225889607/",
