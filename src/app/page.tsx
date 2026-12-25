@@ -132,7 +132,7 @@ export default function HomePage() {
 
       <section className="section shell grid gap-10 lg:grid-cols-2 lg:items-center lg:gap-20">
         <Image
-          src="/shop/shop-front.webp"
+          src="/shop/shop-entrance.webp"
           alt="Our shop at Raghushree Market, with master pillars on display beside the entrance"
           width={765}
           height={1020}
