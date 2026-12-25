@@ -45,10 +45,10 @@ export default function AboutPage() {
       <div className="section shell grid gap-14 lg:grid-cols-[1.25fr_1fr] lg:gap-20">
         <div>
           <Image
-            src="/shop/shop-sign.webp"
-            alt="Our signboard: Mahadev Enterprises, stockist of all types of SS pipe, pipe fittings and railing fittings in grade 202 and 304"
-            width={1240}
-            height={568}
+            src="/shop/shop-entrance.webp"
+            alt="Our shop at Raghushree Market, with master pillars on display beside the entrance"
+            width={765}
+            height={1020}
             sizes="(min-width: 1024px) 660px, 100vw"
             loading="eager"
             className="mb-14 w-full rounded"
